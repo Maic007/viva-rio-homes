@@ -39,7 +39,7 @@ export default function Document() {
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
 
-              gtag('config', 'TU_ID_DE_MEDICION_AQUI');
+              gtag('config', 'G-VR5NDWYEE4');
             `,
           }}
         />
